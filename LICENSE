@@ -1,0 +1,117 @@
+hugree-can 사용 조건 (License terms)
+
+Copyright (c) 2026 hugree lab
+
+한국어 원문 다음에 영어 번역이 있습니다. 두 글의 뜻이 다르면 한국어 원문을 따릅니다.
+
+The Korean text comes first and is followed by an English translation.
+If the two differ, the Korean text governs.
+
+
+[한국어]
+
+hugree-can(이하 '이 소프트웨어')은 hugree lab이 만든 무료 소프트웨어,
+곧 프리웨어입니다. 이 소프트웨어를 설치하거나 사용하면 아래 조건에 동의한
+것으로 봅니다.
+
+1. 무료 사용
+   누구나 이 소프트웨어를 무료로 설치하고 사용할 수 있습니다. 개인 용도는
+   물론 회사 업무와 상업적인 작업에도 쓸 수 있습니다.
+
+2. 재배포
+   hugree lab이 배포한 설치 파일을 고치지 않은 상태로, 이 사용 조건과 고지
+   파일(LICENSE, THIRD-PARTY-NOTICES.txt)을 그대로 함께 두면 무료로 나누어
+   줄 수 있습니다. 이 소프트웨어를 판매하거나, 나누어 주는 대가로 돈을
+   받거나, 판매하는 제품 · 서비스에 넣을 수는 없습니다.
+
+3. 금지 사항
+   - 이 소프트웨어를 수정하는 것
+   - 이 소프트웨어를 디컴파일하거나 리버스 엔지니어링하는 것. 다만 법이
+     명시적으로 허용하는 경우(예: 다른 프로그램과의 호환에 필요한 경우)는
+     예외입니다.
+   - 저작권 표시, 이 사용 조건, 고지를 지우거나 바꾸는 것
+
+   이 소프트웨어가 쓰는 라이브러리의 라이선스(예: 리눅스 판이 쓰는 LGPL
+   시스템 라이브러리)가 허용하도록 요구하는 범위에서는 위 금지 사항이
+   적용되지 않습니다.
+
+4. 오픈 소스 구성 요소
+   이 소프트웨어에 들어 있는 오픈 소스 구성 요소는 각자의 라이선스를
+   따릅니다. 구성 요소와 그 라이선스는 함께 배포되는 THIRD-PARTY-NOTICES.txt에
+   있습니다. 이 사용 조건의 어떤 내용도 그 라이선스가 주는 권리를 제한하지
+   않습니다.
+
+5. 보증 없음 · 책임 제한
+   이 소프트웨어는 '있는 그대로' 제공되며, 상품성, 특정 목적에의 적합성,
+   권리 비침해를 포함한 어떠한 명시적 · 묵시적 보증도 하지 않습니다.
+
+   이 소프트웨어는 CAN 버스에 프레임을 송신할 수 있고, 송신한 프레임은
+   차량과 장비의 동작에 영향을 줄 수 있습니다. 이 소프트웨어를 어떻게
+   쓰는지와 그 결과에 대한 책임은 사용자에게 있습니다.
+
+   법이 허용하는 최대 범위에서, hugree lab은 이 소프트웨어를 사용하거나
+   사용하지 못해 생긴 어떠한 손해(데이터 손실, 장비 손상, 업무 중단 포함)에
+   대해서도 책임지지 않습니다.
+
+6. 조건의 변경
+   이후 판은 다른 조건으로 배포될 수 있습니다. 이미 받은 판에는 그 판과
+   함께 받은 조건이 그대로 적용됩니다.
+
+7. 개인정보
+   이 소프트웨어는 사용 정보를 수집하거나 hugree lab에 보내지 않으며, 계정이나
+   로그인이 필요 없습니다.
+
+
+[English]
+
+hugree-can ("the Software") is freeware made by hugree lab. By installing or
+using the Software, you agree to the terms below.
+
+1. Free use
+   Anyone may install and use the Software free of charge, for personal use
+   as well as for work at a company and for commercial projects.
+
+2. Redistribution
+   You may give away the unmodified installer files published by hugree lab
+   free of charge, as long as these terms and the notice files (LICENSE,
+   THIRD-PARTY-NOTICES.txt) stay with them unchanged. You may not sell the
+   Software, charge for passing it on, or include it in a product or service
+   that is sold.
+
+3. Not allowed
+   - Modifying the Software.
+   - Decompiling or reverse engineering the Software, except where the law
+     expressly permits it (for example, when needed for interoperability
+     with other programs).
+   - Removing or changing copyright notices, these terms or the notices.
+
+   These restrictions do not apply to the extent that the license of a
+   library the Software uses (for example, the LGPL system libraries used by
+   the Linux version) requires such use to be permitted.
+
+4. Open-source components
+   Open-source components included in the Software remain under their own
+   licenses. The components and their licenses are listed in
+   THIRD-PARTY-NOTICES.txt, which comes with the Software. Nothing in these
+   terms limits the rights that those licenses give you.
+
+5. No warranty, limitation of liability
+   The Software is provided "as is", without warranty of any kind, express or
+   implied, including the warranties of merchantability, fitness for a
+   particular purpose and non-infringement.
+
+   The Software can send frames onto CAN buses, and those frames can affect
+   how vehicles and equipment behave. You are responsible for how you use the
+   Software and for the results.
+
+   To the extent permitted by law, hugree lab is not liable for any damages
+   arising from the use of, or inability to use, the Software, including loss
+   of data, damage to equipment and business interruption.
+
+6. Changes to these terms
+   Later versions may come with different terms. The terms that came with a
+   version you already received continue to apply to that version.
+
+7. Privacy
+   The Software does not collect usage information or send it to hugree lab,
+   and needs no account or login.
